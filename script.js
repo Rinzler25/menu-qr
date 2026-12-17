@@ -12,70 +12,70 @@ const menuData = [
         desc: "2 Hot Dog's Hawaianos.",
         icon: "✨",
         featured: true,
-        img: "Imágenes/combo4.jpg"
+        img: "imagenes/combo4.jpg"
       },
       {
         name: "Combo Burger Feria",
         price: "$85",
         desc: "1 Hamburguesa Clasica + 1 Banderilla de feria con sus aderesos a gusto.",
         icon: "✨",
-        img: "Imágenes/combo2.jpg"
+        img: "imagenes/combo2.jpg"
       },
       {
         name: "Combo Mega Pareja",
         price: "$90",
         desc: "1 Hamburguesa Hawaiana + 1 Hot Dog Clasico.",
         icon: "✨",
-        img: "Imágenes/combo1.jpg"
+        img: "imagenes/combo1.jpg"
       },
       {
         name: "Combo Doble Crunch",
         price: "$99",
         desc: "2 Hamburguesas Clasicas.",
         icon: "✨",
-        img: "Imágenes/combo3.jpg"
+        img: "imagenes/combo3.jpg"
       },
       {
         name: "Combo Burger con Papas",
         price: "$110",
         desc: "1 Hamburguesa Hawaiana + Papas a la Francesa.",
         icon: "✨",
-        img: "Imágenes/combo6.jpg"
+        img: "imagenes/combo6.jpg"
       },
       {
         name: "Combo Para Dos",
         price: "$105",
         desc: "2 hot Dog's Clasicos + Nachos.",
         icon: "✨",
-        img: "Imágenes/mega1.jpg"
+        img: "imagenes/mega1.jpg"
       },
       {
         name: "Combo Antojo Callejero",
         price: "$100",
         desc: "1 Chicharrin de Pollo + 1 Super Nachos .",
         icon: "✨",
-        img: "Imágenes/mega5.jpg"
+        img: "imagenes/mega5.jpg"
       },
       {
         name: "Combo Explosivo Doble",
         price: "$120",
         desc: "1 Hamburguesa Explosiva + 1 Hot Dog Explosivo.",
         icon: "✨",
-        img: "Imágenes/mega6.jpg"
+        img: "imagenes/mega6.jpg"
       },
       {
         name: "Combo Cruch Explosivo",
         price: "$120",
         desc: "1 Chicharrin de pollo + 1 Banderilla + 1 Nachos.",
         icon: "✨",
-        img: "Imágenes/mega4.jpg"
+        img: "imagenes/mega4.jpg"
       },
       {
         name: "Combo Pareja Crunch",
         price: "$155",
         desc: "2 Hamburguesas Clasicas + Papas a la Francesa.",
         icon: "✨",
-        img: "Imágenes/mega2.jpg"
+        img: "imagenes/mega2.jpg"
       }
     ]
   },
