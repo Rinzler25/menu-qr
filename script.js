@@ -267,7 +267,7 @@ const menuData = [
     id: "bebidas",
     label: "Bebidas",
     icon: "🥤",
-    title: "Bebidas",
+    title: "Ponche",
     note: "Apartado especial de bebidas",
     items: [
       {
