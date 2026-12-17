@@ -23,20 +23,15 @@
       <a href="https://wa.me/522212889856" target="_blank" rel="noopener">📞 Pedidos: 22-12-88-98-56</a>
     </div>
 
-    <p class="greeting">📝 ¡Hola! Elige lo que más se te antoje y pídelo directo con nosotros</p>
+    <p class="greeting">📝 ¡Hola! Toca una categoría para ver el menú y pídelo directo con nosotros</p>
   </header>
 
-  <!-- Navegación por categorías -->
-  <nav class="categories-nav" id="categoriesNav" aria-label="Categorías del menú">
-    <!-- Se llena automáticamente desde script.js -->
-  </nav>
+  <!-- Al inicio se muestra en cuadros; al elegir categoría sube a fila -->
+  <nav class="categories-nav mode-grid" id="categoriesNav" aria-label="Categorías del menú"></nav>
 
-  <!-- Contenedor principal del menú -->
-  <main class="menu-container" id="menuContainer">
-    <!-- Se llena automáticamente desde script.js -->
-  </main>
+  <!-- Oculto al inicio hasta que eligen una categoría -->
+  <main class="menu-container hidden" id="menuContainer"></main>
 
-  <!-- Pie de página fijo o final con métodos de pago y ubicación -->
   <footer class="footer">
     <div class="footer-note">
       📝 <strong>Toma nota de tu antojo y pídelo con nosotros</strong> · ¡Preparado al momento!
