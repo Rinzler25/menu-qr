@@ -7,75 +7,73 @@ const menuData = [
     note: "¡Ahorra y disfruta más! Pregunta por disponibilidad del día.",
     items: [
       {
-        name: "Combo Mega 1",
-        price: "Consultar",
-        badge: "El más pedido",
-        desc: "Puedes escribir aquí exactamente lo que incluye tu Combo Mega 1.",
-        icon: "🍔",
+        name: "Combo Doble Hawaiano",
+        price: "$80",
+        desc: "2 Hot Dog's Hawaianos.",
+        icon: "✨",
         featured: true,
-        img: "" // Ejemplo: "assets/combo-mega-1.jpg"
+        img: "assets/combo-mega-1.jpg"
       },
       {
-        name: "Combo Mega 2",
-        price: "Consultar",
-        desc: "Descripción de tu Combo Mega 2.",
-        icon: "🍔",
-        img: ""
-      },
-      {
-        name: "Combo Mega 4",
-        price: "Consultar",
-        desc: "Descripción de tu Combo Mega 4.",
-        icon: "🌭",
-        img: ""
-      },
-      {
-        name: "Combo Mega 5",
-        price: "Consultar",
-        desc: "Descripción de tu Combo Mega 5.",
-        icon: "🍟",
-        img: ""
-      },
-      {
-        name: "Combo Mega 6",
-        price: "Consultar",
-        desc: "Descripción de tu Combo Mega 6.",
-        icon: "🔥",
-        img: ""
-      },
-      {
-        name: "Combo Irresistible 1",
-        price: "Consultar",
-        badge: "Favorito",
-        desc: "Descripción de tu Combo Irresistible 1.",
+        name: "Combo Burger Feria",
+        price: "$85",
+        desc: "1 Hamburguesa Clasica + 1 Banderilla de feria con sus aderesos a gusto.",
         icon: "✨",
         img: ""
       },
       {
-        name: "Combo Irresistible 2",
-        price: "Consultar",
-        desc: "Descripción de tu Combo Irresistible 2.",
+        name: "Combo Mega Pareja",
+        price: "$90",
+        desc: "1 Hamburguesa Hawaiana + 1 Hot Dog Clasico.",
         icon: "✨",
         img: ""
       },
       {
-        name: "Combo Irresistible 3",
-        price: "Consultar",
-        desc: "Descripción de tu Combo Irresistible 3.",
+        name: "Combo Doble Crunch",
+        price: "$99",
+        desc: "2 Hamburguesas Clasicas.",
         icon: "✨",
         img: ""
       },
       {
-        name: "Combo Irresistible 4",
-        price: "Consultar",
-        desc: "Descripción de tu Combo Irresistible 4.",
+        name: "Combo Burger con Papas",
+        price: "$110",
+        desc: "1 Hamburguesa Hawaiana + Papas a la Francesa.",
         icon: "✨",
         img: ""
       },
       {
-        name: "Combo Irresistible 6",
-        price: "Consultar",
-        desc: "Descripción de tu Combo Irresistible 6.",
+        name: "Combo Para Dos",
+        price: "$105",
+        desc: "2 hot Dog's Clasicos + Nachos.",
+        icon: "✨",
+        img: ""
+      },
+      {
+        name: "Combo Antojo Callejero",
+        price: "$100",
+        desc: "1 Chicharrin de Pollo + 1 Super Nachos .",
+        icon: "✨",
+        img: ""
+      },
+      {
+        name: "Combo Explosivo Doble",
+        price: "$120",
+        desc: "1 Hamburguesa Explosiva + 1 Hot Dog Explosivo.",
+        icon: "✨",
+        img: ""
+      },
+      {
+        name: "Combo Cruch Explosivo",
+        price: "$120",
+        desc: "1 Chicharrin de pollo + 1 Banderilla + 1 Nachos.",
+        icon: "✨",
+        img: ""
+      },
+      {
+        name: "Combo Pareja Crunch",
+        price: "$155",
+        desc: "2 Hamburguesas Clasicas + Papas a la Francesa.",
         icon: "✨",
         img: ""
       }
