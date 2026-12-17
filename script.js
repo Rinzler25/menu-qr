@@ -12,70 +12,70 @@ const menuData = [
         desc: "2 Hot Dog's Hawaianos.",
         icon: "✨",
         featured: true,
-        img: "imagenes/combo4.jpg"
+        img: "Imágenes/combo4.jpg"
       },
       {
         name: "Combo Burger Feria",
         price: "$85",
         desc: "1 Hamburguesa Clasica + 1 Banderilla de feria con sus aderesos a gusto.",
         icon: "✨",
-        img: "imagenes/combo2.jpg"
+        img: "Imágenes/combo2.jpg"
       },
       {
         name: "Combo Mega Pareja",
         price: "$90",
         desc: "1 Hamburguesa Hawaiana + 1 Hot Dog Clasico.",
         icon: "✨",
-        img: "imagenes/combo1.jpg"
+        img: "Imágenes/combo1.jpg"
       },
       {
         name: "Combo Doble Crunch",
         price: "$99",
         desc: "2 Hamburguesas Clasicas.",
         icon: "✨",
-        img: "imagenes/combo3.jpg"
+        img: "Imágenes/combo3.jpg"
       },
       {
         name: "Combo Burger con Papas",
         price: "$110",
         desc: "1 Hamburguesa Hawaiana + Papas a la Francesa.",
         icon: "✨",
-        img: "imagenes/combo6.jpg"
+        img: "Imágenes/combo6.jpg"
       },
       {
         name: "Combo Para Dos",
         price: "$105",
         desc: "2 hot Dog's Clasicos + Nachos.",
         icon: "✨",
-        img: "imagenes/mega1.jpg"
+        img: "Imágenes/mega1.jpg"
       },
       {
         name: "Combo Antojo Callejero",
         price: "$100",
         desc: "1 Chicharrin de Pollo + 1 Super Nachos .",
         icon: "✨",
-        img: "imagenes/mega5.jpg"
+        img: "Imágenes/mega5.jpg"
       },
       {
         name: "Combo Explosivo Doble",
         price: "$120",
         desc: "1 Hamburguesa Explosiva + 1 Hot Dog Explosivo.",
         icon: "✨",
-        img: "imagenes/mega6.jpg"
+        img: "Imágenes/mega6.jpg"
       },
       {
         name: "Combo Cruch Explosivo",
         price: "$120",
         desc: "1 Chicharrin de pollo + 1 Banderilla + 1 Nachos.",
         icon: "✨",
-        img: "imagenes/mega4.jpg"
+        img: "Imágenes/mega4.jpg"
       },
       {
         name: "Combo Pareja Crunch",
         price: "$155",
         desc: "2 Hamburguesas Clasicas + Papas a la Francesa.",
         icon: "✨",
-        img: "imagenes/mega2.jpg"
+        img: "Imágenes/mega2.jpg"
       }
     ]
   },
@@ -350,27 +350,33 @@ const menuData = [
 
 const nav = document.getElementById("categoriesNav");
 const container = document.getElementById("menuContainer");
+let selectedCategoryId = null;
 
-function renderNav(activeId) {
+function renderNav() {
+  nav.className = `categories-nav ${selectedCategoryId ? "mode-bar" : "mode-grid"}`;
   nav.innerHTML = "";
+
   menuData.forEach((cat) => {
     const btn = document.createElement("button");
-    btn.className = `cat-btn ${cat.id === activeId ? "active" : ""}`;
+    btn.className = `cat-btn ${cat.id === selectedCategoryId ? "active" : ""}`;
     btn.innerHTML = `<span class="icon">${cat.icon}</span><span>${cat.label}</span>`;
-    btn.onclick = () => {
-      renderCategory(cat.id);
-      renderNav(cat.id);
-    };
+    btn.onclick = () => selectCategory(cat.id);
     nav.appendChild(btn);
   });
 }
 
-function renderCategory(categoryId) {
+function selectCategory(categoryId) {
+  selectedCategoryId = categoryId;
+  renderNav();
+
   const cat = menuData.find((c) => c.id === categoryId);
   if (!cat) return;
 
+  container.classList.remove("hidden");
+
   const extraHtml = cat.extra ? `<div class="extra-banner">${cat.extra}</div>` : "";
   const noteHtml = cat.note ? `<p class="section-note">${cat.note}</p>` : "";
+  const isCombo = cat.id === "combos";
 
   const itemsHtml = cat.items
     .map((item) => {
@@ -380,7 +386,7 @@ function renderCategory(categoryId) {
       const badge = item.badge ? `<span class="badge">${item.badge}</span>` : "";
 
       return `
-        <article class="card ${item.featured ? "featured" : ""}">
+        <article class="card ${item.featured ? "featured" : ""} ${isCombo ? "combo-card" : ""}">
           <div class="card-icon">${media}</div>
           <div class="card-body">
             <div class="card-top">
@@ -398,15 +404,24 @@ function renderCategory(categoryId) {
   container.innerHTML = `
     <section>
       <div class="section-header">
-        <h2 class="section-title">${cat.icon} ${cat.title}</h2>
+        <div class="section-top-row">
+          <h2 class="section-title">${cat.icon} ${cat.title}</h2>
+          <button type="button" class="back-grid-btn" id="backGridBtn">⊞ Todos los cuadros</button>
+        </div>
         ${noteHtml}
         ${extraHtml}
       </div>
       <div class="items-list">${itemsHtml}</div>
     </section>
   `;
+
+  document.getElementById("backGridBtn").onclick = () => {
+    selectedCategoryId = null;
+    container.classList.add("hidden");
+    container.innerHTML = "";
+    renderNav();
+  };
 }
 
-// Inicia mostrando la sección de Combos
-renderNav("combos");
-renderCategory("combos");
+// Al entrar se muestran solo los cuadros de categorías
+renderNav();
