@@ -203,7 +203,7 @@ const menuData = [
         name: "Waffle Especial",
         price: "$75",
         desc: "2 piezas con una bola de helado, fruta y un topping a elegir.",
-        img: "imagenes/wafles.jpg"
+        img: "imagenes/waffles.jpg"
       },
       {
         name: "Mini Hotcakes (Paquetito)",
