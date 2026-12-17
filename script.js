@@ -11,7 +11,7 @@ const menuData = [
         price: "$80",
         desc: "2 Hot Dog's Hawaianos.",
         featured: true,
-        img: "imagenes/combo4.jpg"
+        img: "imagenes/combo1.jpg"
       },
       {
         name: "Combo Burger Feria",
@@ -23,49 +23,49 @@ const menuData = [
         name: "Combo Mega Pareja",
         price: "$90",
         desc: "1 Hamburguesa Hawaiana + 1 Hot Dog Clasico.",
-        img: "imagenes/combo1.jpg"
+        img: "imagenes/combo3.jpg"
       },
       {
         name: "Combo Doble Crunch",
         price: "$99",
         desc: "2 Hamburguesas Clasicas.",
-        img: "imagenes/combo3.jpg"
+        img: "imagenes/combo4.jpg"
       },
       {
         name: "Combo Burger con Papas",
         price: "$110",
         desc: "1 Hamburguesa Hawaiana + Papas a la Francesa.",
-        img: "imagenes/combo6.jpg"
+        img: "imagenes/combo5.jpg"
       },
       {
         name: "Combo Para Dos",
         price: "$105",
         desc: "2 hot Dog's Clasicos + Nachos.",
-        img: "imagenes/mega1.jpg"
+        img: "imagenes/combo6.jpg"
       },
       {
         name: "Combo Antojo Callejero",
         price: "$100",
         desc: "1 Chicharrin de Pollo + 1 Super Nachos .",
-        img: "imagenes/mega5.jpg"
+        img: "imagenes/combo7.jpg"
       },
       {
         name: "Combo Explosivo Doble",
         price: "$120",
         desc: "1 Hamburguesa Explosiva + 1 Hot Dog Explosivo.",
-        img: "imagenes/mega6.jpg"
+        img: "imagenes/combo8.jpg"
       },
       {
         name: "Combo Cruch Explosivo",
         price: "$120",
         desc: "1 Chicharrin de pollo + 1 Banderilla + 1 Nachos.",
-        img: "imagenes/mega4.jpg"
+        img: "imagenes/combo9.jpg"
       },
       {
         name: "Combo Pareja Crunch",
         price: "$155",
         desc: "2 Hamburguesas Clasicas + Papas a la Francesa.",
-        img: "imagenes/mega2.jpg"
+        img: "imagenes/combo10.jpg"
       }
     ]
   },
@@ -80,13 +80,13 @@ const menuData = [
         name: "Hamburguesa Clásica",
         price: "$55",
         desc: "Capa de mayonesa, lechuga china, carne, queso amarillo, jitomate y cebolla.",
-        img: ""
+        img: "imagenes/hamburguesa.jpg"
       },
       {
         name: "Hamburguesa Hawaiana",
         price: "$65",
         desc: "Capa de mayonesa, carne, queso gratinado, jamón frito, piña, jitomate y cebolla.",
-        img: ""
+        img: "imagenes/hamburH.jpg"
       },
       {
         name: "Hamburguesa Explosiva",
@@ -94,31 +94,31 @@ const menuData = [
         badge: "Súper completa",
         featured: true,
         desc: "Capa de mayonesa, lechuga china, carne, salchicha, jamón frito, tocino, queso amarillo, jitomate y cebolla.",
-        img: ""
+        img: "imagenes/hamburEx.jpg"
       },
       {
         name: "Hot Dog Sencillo",
         price: "$35",
         desc: "Salchicha de pavo, jitomate, cebolla y aderezos.",
-        img: ""
+        img: "imagenes/hotdog.jpg"
       },
       {
         name: "Hot Dog Hawaiano",
         price: "$45",
         desc: "Salchicha de pavo, jamón frito, queso gratinado, piña, jitomate, cebolla y aderezos.",
-        img: ""
+        img: "imagenes/hotH.jpg"
       },
       {
         name: "Hot Dog Explosivo",
         price: "$55",
         desc: "Salchicha de pavo, jamón frito, tocino, queso gratinado, jitomate, cebolla y aderezos.",
-        img: ""
+        img: "imagenes/hotEx.jpg"
       },
       {
         name: "Banderillas Clásicas de la Feria",
         price: "$40",
         desc: "Crujientes salchichas de pavo en brocheta, capeadas con masa dulce secreta y fritas al momento. Con cátsup y mostaza.",
-        img: ""
+        img: "imagenes/banderillas.jpg"
       }
     ]
   },
@@ -132,32 +132,32 @@ const menuData = [
         name: "Papas a la Francesa",
         price: "$55",
         desc: "Cátsup, mayonesa, queso amarillo y salsa.",
-        img: ""
+        img: "imagenes/papas.jpg"
       },
       {
         name: "Nachos",
         price: "$45",
         desc: "Frijoles, queso amarillo y rajas.",
-        img: ""
+        img: "imagenes/nachos.jpg"
       },
       {
         name: "Súper Nachos",
         price: "$65",
         badge: "Para compartir",
         desc: "Hojuela, frijoles, queso amarillo, carne asada, cebolla, jitomate y rajas.",
-        img: ""
+        img: "imagenes/Snachos.jpg"
       },
       {
         name: "Maruchan Preparada",
         price: "$35",
         desc: "Preparada con limón, sal y salsa.",
-        img: ""
+        img: "imagenes/maruchan.jpg"
       },
       {
         name: "Chicharrines de Pollo",
         price: "$45",
         desc: "Preparados con mayonesa, lechuga, pollo, jitomate, aguacate, crema, queso y salsa.",
-        img: ""
+        img: "imagenes/chicharrines.png"
       }
     ]
   },
@@ -172,44 +172,44 @@ const menuData = [
         name: "Crepa Clásica",
         price: "$35",
         desc: "1 ingrediente a elegir: Lechera, mermelada o miel. (+$10 con fruta).",
-        img: ""
+        img: "imagenes/crepas.jpg"
       },
       {
         name: "Crepa Favorita",
         price: "$45",
         desc: "2 ingredientes a elegir: Cajeta, Nutella, mermelada, Lechera, miel o Hershey's. (+$10 con fruta).",
-        img: ""
+        img: "imagenes/crepa2.jpg"
       },
       {
         name: "Crepa Tentación",
         price: "$65",
         badge: "Recomendada",
         desc: "3 ingredientes a elegir: Queso Philadelphia, Nutella, cajeta, dulce de leche, mermelada, Lechera, miel o Hershey's. (+$10 con fruta).",
-        img: ""
+        img: "imagenes/crepa3.jpg"
       },
       {
         name: "Crepa Hawaiana",
         price: "$65",
         desc: "Salada: Queso gratinado, jamón de pavo y piña.",
-        img: ""
+        img: "imagenes/crepa4.jpg"
       },
       {
         name: "Waffle Sencillo",
         price: "$40",
         desc: "2 piezas + 2 ingredientes a elegir: Lechera, mermelada, Nutella, cajeta o miel.",
-        img: ""
+        img: "imagenes/wafle.jpeg"
       },
       {
         name: "Waffle Especial",
         price: "$75",
         desc: "2 piezas con una bola de helado, fruta y un topping a elegir.",
-        img: ""
+        img: "imagenes/wafles.jpg"
       },
       {
         name: "Mini Hotcakes (Paquetito)",
         price: "$65",
         desc: "10 piezas + 2 dulces a elegir (mermelada, Lechera, Nutella, Hershey's) + fruta a elegir.",
-        img: ""
+        img: "imagenes/hotcakes.jpg"
       }
     ]
   },
@@ -223,43 +223,43 @@ const menuData = [
         name: "Cheesecake de Fresa",
         price: "$35",
         desc: "Base de galleta con relleno de queso crema, fresa y chantilly.",
-        img: ""
+        img: "imagenes/cheese.jpeg"
       },
       {
         name: "Cheesecake de Zarzamora",
         price: "$35",
         desc: "Base de galleta con relleno de queso crema, zarzamora y chantilly.",
-        img: ""
+        img: "imagenes/chesee.jpeg"
       },
       {
         name: "Pay de Limón",
         price: "$40",
         desc: "Base de galleta, relleno cremoso de limón decorado con durazno.",
-        img: ""
+        img: "imagenes/pay.jpg"
       },
       {
         name: "Ensalada de Manzana",
         price: "$30",
         desc: "Trozos de manzana con mezcla cremosa, nuez y zanahoria.",
-        img: ""
+        img: "imagenes/ensa.jpg"
       },
       {
         name: "Fresas con Crema",
         price: "$35",
         desc: "Envase de crema con fresas frescas.",
-        img: ""
+        img: "imagenes/fresa.jpeg"
       },
       {
         name: "Plátanos Fritos",
         price: "$40",
         desc: "Plátanos sencillos con crema y Lechera.",
-        img: ""
+        img: "imagenes/pla.jpg"
       },
       {
         name: "Súper Plátanos",
         price: "$60",
         desc: "Plátanos con Lechera, crema, un dulce, un topping y galleta.",
-        img: ""
+        img: "imagenes/plata.jpg"
       }
     ]
   },
@@ -274,13 +274,13 @@ const menuData = [
         name: "Ponche Chico (14 oz)",
         price: "$35",
         desc: "Ponche de jamaica con trozos de caña, manzana y tejocote.",
-        img: ""
+        img: "imagenes/ponc.jpg"
       },
       {
         name: "Ponche Grande (32 oz)",
         price: "$60",
         desc: "Ponche de jamaica con trozos de caña, manzana y tejocote.",
-        img: ""
+        img: "imagenes/ponche.jpeg"
       }
     ]
   },
