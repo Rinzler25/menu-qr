@@ -373,6 +373,7 @@ function selectCategory(categoryId) {
   if (!cat) return;
 
   container.classList.remove("hidden");
+  container.style.display = "flex";
 
   const extraHtml = cat.extra ? `<div class="extra-banner">${cat.extra}</div>` : "";
   const noteHtml = cat.note ? `<p class="section-note">${cat.note}</p>` : "";
@@ -381,7 +382,7 @@ function selectCategory(categoryId) {
   const itemsHtml = cat.items
     .map((item) => {
       const media = item.img
-        ? `<img src="${item.img}" alt="${item.name}" loading="lazy" />`
+        ? `<img src="${item.img}" alt="${item.name}" loading="lazy" onerror="this.style.display='none'; this.parentElement.textContent='${item.icon}';" />`
         : item.icon;
       const badge = item.badge ? `<span class="badge">${item.badge}</span>` : "";
 
@@ -415,13 +416,19 @@ function selectCategory(categoryId) {
     </section>
   `;
 
-  document.getElementById("backGridBtn").onclick = () => {
-    selectedCategoryId = null;
-    container.classList.add("hidden");
-    container.innerHTML = "";
-    renderNav();
-  };
+  const backBtn = document.getElementById("backGridBtn");
+  if (backBtn) {
+    backBtn.onclick = () => {
+      selectedCategoryId = null;
+      container.classList.add("hidden");
+      container.style.display = "none";
+      container.innerHTML = "";
+      renderNav();
+    };
+  }
 }
 
 // Al entrar se muestran solo los cuadros de categorías
+container.classList.add("hidden");
+container.style.display = "none";
 renderNav();
