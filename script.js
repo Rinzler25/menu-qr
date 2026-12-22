@@ -12,13 +12,13 @@ const menuData = [
         desc: "2 Hot Dog's Hawaianos.",
         featured: true,
         img: "imagenes/combo1.jpg"
-      },
+      },/*
       {
         name: "Combo Burger Feria",
         price: "$85",
         desc: "1 Hamburguesa Clasica + 1 Banderilla de feria con sus aderesos a gusto.",
         img: "imagenes/combo2.jpg"
-      },
+      },*/
       {
         name: "Combo Mega Pareja",
         price: "$90",
@@ -54,13 +54,13 @@ const menuData = [
         price: "$120",
         desc: "1 Hamburguesa Explosiva + 1 Hot Dog Explosivo.",
         img: "imagenes/combo8.jpg"
-      },
+      },/*
       {
         name: "Combo Cruch Explosivo",
         price: "$120",
         desc: "1 Chicharrin de pollo + 1 Banderilla + 1 Nachos.",
         img: "imagenes/combo9.jpg"
-      },
+      },*/
       {
         name: "Combo Pareja Crunch",
         price: "$155",
@@ -89,6 +89,20 @@ const menuData = [
         img: "imagenes/hamburH.jpg"
       },
       {
+        name: "TociBurguer",
+        price: "$70",
+        featured: true,
+        desc: "Capa de mayonesa, lechuga china, carne,3 capas de tocino, queso amarillo, jitomate y cebolla.",
+        img: "imagenes/hamburT.jpg"
+      },
+      {
+        name: "CheeseBurger",
+        price: "$70",
+        featured: true,
+        desc: "Capa de mayonesa, lechuga china, carne, extra extra queso amarillo, jitomate y cebolla.",
+        img: "imagenes/hamburCh.jpg"
+      },
+      {
         name: "Hamburguesa Explosiva",
         price: "$75",
         badge: "Súper completa",
@@ -113,13 +127,13 @@ const menuData = [
         price: "$55",
         desc: "Salchicha de pavo, jamón frito, tocino, queso gratinado, jitomate, cebolla y aderezos.",
         img: "imagenes/hotEx.jpg"
-      },
+      },/*
       {
         name: "Banderillas Clásicas de la Feria",
         price: "$40",
         desc: "Crujientes salchichas de pavo en brocheta, capeadas con masa dulce secreta y fritas al momento. Con cátsup y mostaza.",
         img: "imagenes/banderillas.jpg"
-      }
+      }*/
     ]
   },
   {
