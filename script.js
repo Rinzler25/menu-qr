@@ -256,13 +256,13 @@ const menuData = [
         price: "$30",
         desc: "Trozos de manzana con mezcla cremosa, nuez y zanahoria.",
         img: "imagenes/ensa.jpg"
-      },
+      },/*
       {
         name: "Fresas con Crema",
         price: "$35",
         desc: "Envase de crema con fresas frescas.",
         img: "imagenes/fresa.jpeg"
-      },
+      },*/
       {
         name: "Plátanos Fritos",
         price: "$40",
